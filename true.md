@@ -8,7 +8,6 @@ Atlas collaboratif sourcé de concepts de psychologie, en graphe navigable et fi
 
 - **PEGI** : 12
 - **Permissivité** : Strict
-- **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
 - **Peur / horreur** : non
