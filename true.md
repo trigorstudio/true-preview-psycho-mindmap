@@ -8,7 +8,7 @@ Atlas collaboratif sourcé de concepts de psychologie, en graphe navigable et fi
 
 - **PEGI** : 12
 - **Permissivité** : Strict
-- **Fusion automatique** : non
+- **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
 - **Peur / horreur** : non
@@ -23,7 +23,7 @@ Atlas collaboratif sourcé de concepts de psychologie, en graphe navigable et fi
 - Enrichir data.json : concepts avec id, name, domain, description, sources ; liens avec from, to et type (influence, association, composante). Référencer des publications ou sources académiques fiables. Une relation n’est pas nécessairement causale. Ni diagnostic, ni conseil médical individualisé. Préserver l’accessibilité de la liste des concepts.
 - Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-psycho-mindmap.
-- Les contributions passent par GitHub, avec validation humaine avant fusion. Aucun faux bouton ni publication locale présentée comme communautaire.
+- Les contributions passent par GitHub. TRUE tente de fusionner automatiquement les contributions approuvées en voie verte ; les autres pull requests ouvertes restent en attente de relecture. Aucun faux bouton ni publication locale présentée comme communautaire.
 - Tout remplacement référence ce qu’il remplace avec supersedes ; l’élément remplacé référence son remplaçant avec replacedBy. Ne pas effacer silencieusement l’historique.
 
 ## Priorités secondaires
